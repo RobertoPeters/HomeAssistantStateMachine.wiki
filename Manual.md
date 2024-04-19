@@ -76,4 +76,30 @@ When an error occurs the state machine will:
 
 Select [State Machines] from the menu to see the list of available state machines. To add a state machine, press [Add]
 
+![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/4a680a0e-a8ae-4da4-aa58-a0c73c92e9de)
+
+Your newly created state machine will be added to the list.
+
+![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/20cb6d40-1697-4820-a668-e0560668cb85)
+
+
+## Editing a state machine
+
+Select the state machine to edit it.
+
+You will now see a window with three areas. First area is the main area where you can create states and transitions. All actions can be done by using the context menu (right mouse click in edit area, but most actions have also a button on top.
+
+![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/573a5da8-bc55-4659-9c41-9fc4590d5ac3)
+
+[Add State] will add a state at a default location.
+[Save] will save the state machine states and transisions and restart the state machine
+[Stop] will, in case the state machine is in 'Running' mode stop de state machine and set it to 'NotRunning'
+[Restart] will re-create the context and start running (see lifecycle of a state machine)
+[Reload] will reload the state machine from the last saved configuration
+[Edit Properties] will display the machine state properties dialog (as shown when creating a state machine)
+[Script] will show a dialog with the script it will generate using the current configuration
+[Export] will download a json file of the state machine configuration
+[Import] will allow you to select a json file to load a previous state machine configuration
+[Delete] will delete the state machine
+
 
