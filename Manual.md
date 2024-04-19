@@ -128,5 +128,19 @@ Once you release the mouse you will see a dialog for the transition configuratio
 
 Now press [Save] to save the state machine. In the example shown it will start running and go to the state 'Start' and after 10 seconds it will move to 'Done'.
 
+### Interactive script execution
+
+As shown above, the state machine is running in a javascript context. Variables can be created, manipulated etc. But also, you might want to check a state entry action script e.g. turning a light off (call a HA service).
+
+At the bottom of the screen you see the interactive javascript command editor.
+
+![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/b028ffc2-4ed5-46c6-bd06-86a904a92cc7)
+
+In our example we created a variable 'x' in our start up script. In order to view the value of this variable we can enter 'x' in the editor and press [Execute]
+
+The result will be:
+![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/911464b9-492e-4fb2-b0d9-8f78592f80ab)
+
+
 
 
