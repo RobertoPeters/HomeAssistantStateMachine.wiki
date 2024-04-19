@@ -139,6 +139,7 @@ At the bottom of the screen you see the interactive javascript command editor.
 In our example we created a variable 'x' in our start up script. In order to view the value of this variable we can enter 'x' in the editor and press [Execute]
 
 The result will be:
+
 ![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/911464b9-492e-4fb2-b0d9-8f78592f80ab)
 
 
