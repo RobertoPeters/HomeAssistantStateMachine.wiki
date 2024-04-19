@@ -92,14 +92,41 @@ You will now see a window with three areas. First area is the main area where yo
 ![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/573a5da8-bc55-4659-9c41-9fc4590d5ac3)
 
 [Add State] will add a state at a default location.
+
 [Save] will save the state machine states and transisions and restart the state machine
+
 [Stop] will, in case the state machine is in 'Running' mode stop de state machine and set it to 'NotRunning'
+
 [Restart] will re-create the context and start running (see lifecycle of a state machine)
+
 [Reload] will reload the state machine from the last saved configuration
+
 [Edit Properties] will display the machine state properties dialog (as shown when creating a state machine)
+
 [Script] will show a dialog with the script it will generate using the current configuration
+
 [Export] will download a json file of the state machine configuration
+
 [Import] will allow you to select a json file to load a previous state machine configuration
+
 [Delete] will delete the state machine
+
+### Adding a state
+
+Press the [Add State] button or right click on the location where you want the state.
+
+![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/b3c62038-4c11-4925-a2aa-0aa76dccb5a1)
+
+Provide a name, select the type of state and optionally a description and an entry script
+
+### Adding a transition
+
+Hover the mouse over a connection point of the 'Source' state. Richt click on it and drag it to a connection point of the 'Target' state.
+Once you release the mouse you will see a dialog for the transition configuration.
+
+![image](https://github.com/RobertoPeters/HomeAssistantStateMachine/assets/5654611/e4af05f6-2def-483c-abef-e5fb9456d315)
+
+Now press [Save] to save the state machine. In the example shown it will start running and go to the state 'Start' and after 10 seconds it will move to 'Done'.
+
 
 
