@@ -1,7 +1,7 @@
 # Introduction
 
 Home Assistant State Machine (HASM) is an automation tool that allows programming your home automation using State Transition Diagrams or Grafcet.
-This application is focussing on Home Assistant due to the fact that it supports a huge amount of devices and widely used. However, plans are to support more standard protocols like MQTT in the future so also other automation controllers can be controlled by HASM like the Homey.
+This application is focussing on Home Assistant due to the fact that it supports a huge amount of devices and widely used. However, also MQTT is supported by HASM like the Homey.
 
 # Why not use Node-RED?
 
