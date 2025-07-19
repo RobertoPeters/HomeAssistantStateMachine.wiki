@@ -13,7 +13,7 @@ To store your settings outside the docker container (as you should ;-) ) you add
 Example:
 
     ports:
-      - "3020:3020"
+      - "3080:3080"
     volumes:
       - ./Docker:/app/Settings
 
