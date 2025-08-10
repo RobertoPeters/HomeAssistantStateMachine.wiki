@@ -11,3 +11,5 @@ But for simple automations, flows and scripting is added so Hasm can be a one st
 # Content
 
 This wiki explains the installation and use of HASM
+
+NOTE: The Manual is under construction
