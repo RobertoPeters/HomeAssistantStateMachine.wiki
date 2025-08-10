@@ -5,6 +5,8 @@ This application is focussing on Home Assistant due to the fact that it supports
 
 <img width="1058" height="689" alt="image" src="https://github.com/user-attachments/assets/26919a60-f322-4ce5-aa7f-b645155710a2" />
 
+<img width="1064" height="638" alt="image" src="https://github.com/user-attachments/assets/ffe187d8-c112-4a73-af29-feb8e1e8a147" />
+
 
 # Why not use Node-RED?
 
