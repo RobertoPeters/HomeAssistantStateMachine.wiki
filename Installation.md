@@ -24,8 +24,7 @@ sample docker-compose.yml file that includes Home Assistant container:
 ```
 services:
   hasm:
-    build: 
-      dockerfile: ./Dockerfile
+    image: robertpeters/homeassistantstatemachine:dev
     environment:
       - TZ=Europe/Amsterdam
     ports:
