@@ -12,10 +12,38 @@ To store your settings outside the docker container (as you should ;-) ) you add
 
 Example:
 
+```
     ports:
       - "3080:3080"
     volumes:
       - ./Docker:/app/Settings
+```
+
+
+sample docker-compose.yml file that includes Home Assistant container:
+```
+services:
+  hasm:
+    build: 
+      dockerfile: ./Dockerfile
+    environment:
+      - TZ=Europe/Amsterdam
+    ports:
+      - "3080:3080"
+    volumes:
+      - ./Docker:/app/Settings
+
+  ha:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: ha
+    volumes:
+      - ./Docker/ha:/config
+    ports:
+      - "8123:8123"
+    restart: unless-stopped
+    privileged: true
+```
+
 
 
 
