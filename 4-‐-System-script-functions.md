@@ -11,6 +11,7 @@ var client_HomeAssistant = 0
 var client_Mqtt = 1
 var client_Generic = 2
 var client_Timer = 3
+var client_SqliteDatabase = 4
 
  //====================================================================================
  // SYSTEM METHODS
