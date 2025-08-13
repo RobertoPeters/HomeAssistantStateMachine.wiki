@@ -7,7 +7,10 @@ You can write javascript code, but some methods are added to interact with the s
  //====================================================================================
  // SYSTEM CONSTANTS
  //====================================================================================
- var {{string.Join("\r\nvar ", ((ClientType[])Enum.GetValues(typeof(ClientType))).Select(x => $"client_{Enum.GetName(x)} = {(int)x}").ToList())}}
+var client_HomeAssistant = 0
+var client_Mqtt = 1
+var client_Generic = 2
+var client_Timer = 3
 
  //====================================================================================
  // SYSTEM METHODS
