@@ -1,3 +1,5 @@
+**This project has been replaced by 'The Ultimate Automation Tool'** (https://github.com/RobertoPeters/TheUltimateAutomationTool)
+
 # Introduction
 
 Home Assistant State Machine (HASM) is an automation tool that allows programming your home automation using State Transition Diagrams or Grafcet, Flows or scripting.
